@@ -1,0 +1,3 @@
+Warning (10268): Verilog HDL information at statemachine.sv(32): always construct contains both blocking and non-blocking assignments File: C:/Users/aiman/Documents/UBC/CPEN 311/Baccarat/statemachine.sv Line: 32
+Warning (10268): Verilog HDL information at dealcard.sv(8): always construct contains both blocking and non-blocking assignments File: C:/Users/aiman/Documents/UBC/CPEN 311/Baccarat/dealcard.sv Line: 8
+Warning (10268): Verilog HDL information at datapath.sv(23): always construct contains both blocking and non-blocking assignments File: C:/Users/aiman/Documents/UBC/CPEN 311/Baccarat/datapath.sv Line: 23
